@@ -13,5 +13,5 @@ Feature: Purchase flow in SauceDemo
     And adds two products to the cart
     And views the cart
     And completes the purchase form with the following information first name "Luis" last name "Molina" postal code "050001"
-    Then the user should see the confirmation message "THANK YOU FOR YOUR ORDER"
+    Then the user should see the confirmation message "Thank you for your order!"
 

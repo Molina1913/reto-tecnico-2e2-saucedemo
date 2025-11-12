@@ -11,7 +11,7 @@ public class CheckoutPage {
     public static final Target POSTAL_CODE_INPUT = Target
             .the("Postal code input").located(By.id("postal-code"));
     public static final Target CONTINUE_BUTTON = Target
-            .the("Continue button").located(By.xpath("//input[@value='CONTINUE']"));
+            .the("Continue button").located(By.xpath("//input[@id='continue']"));
     public static final Target FINISH_BUTTON = Target
-            .the("Finish button").located(By.xpath("//a[contains(text(), 'FINISH')]"));
+            .the("Finish button").located(By.xpath("//button[@id='finish']"));
 }
